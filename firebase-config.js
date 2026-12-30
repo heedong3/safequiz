@@ -7,4 +7,4 @@ export const firebaseConfig = {
   "messagingSenderId": "509598393696",
   "appId": "1:509598393696:web:96246fb08b77f418e9aa05"
 };
-export const ADMIN_UID = "k105y88NXxZlVmu3m5TqAdcQQEb2";
+export const ADMIN_UID = "NAEplmRJa1acEgcHwS7Vys1UYFf1";
