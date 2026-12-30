@@ -1,9 +1,9 @@
 {
   "rules": {
     ".read": false,
-    ".write": "auth != null && auth.uid === 'YOUR_ADMIN_UID'",
+    ".write": "auth != null && auth.uid === 'k105y88NXxZlVmu3m5TqAdcQQEb2'",
     "private": {
-      ".read": "auth != null && auth.uid === 'YOUR_ADMIN_UID'"
+      ".read": "auth != null && auth.uid === 'k105y88NXxZlVmu3m5TqAdcQQEb2'"
     },
     "state": {
       ".read": "auth != null"
@@ -20,11 +20,11 @@
       }
     },
     "answers": {
-      ".read": "auth != null && auth.uid === 'YOUR_ADMIN_UID'",
+      ".read": "auth != null && auth.uid === 'k105y88NXxZlVmu3m5TqAdcQQEb2'",
       "$class": {
-        ".read": "auth != null && (root.child('roster').child($class).child('uid').val() === auth.uid || auth.uid === 'YOUR_ADMIN_UID')",
+        ".read": "auth != null && (root.child('roster').child($class).child('uid').val() === auth.uid || auth.uid === 'k105y88NXxZlVmu3m5TqAdcQQEb2')",
         ".write": "auth != null && ($class.matches(/^[12]-[1-8]$/) || $class.matches(/^3-[1-7]$/)) && root.child('roster').child($class).child('uid').val() === auth.uid && root.child('state/phase').val() === 'question' && now < root.child('state/deadline').val() && newData.exists()",
-        ".validate": "(auth != null && auth.uid === 'YOUR_ADMIN_UID') || (newData.hasChildren(['choice','round','elapsed','submittedAt']) && (newData.child('choice').val() === 1 || newData.child('choice').val() === 2 || newData.child('choice').val() === 3) && newData.child('round').val() === root.child('state/round').val() && newData.child('elapsed').isNumber() && newData.child('elapsed').val() >= 0 && newData.child('elapsed').val() <= 30000 && newData.child('submittedAt').val() === now && newData.child('elapsed').val() >= 30000 - (root.child('state/deadline').val() - now) - 1500 && newData.child('elapsed').val() <= 30000 - (root.child('state/deadline').val() - now) + 1500)",
+        ".validate": "(auth != null && auth.uid === 'k105y88NXxZlVmu3m5TqAdcQQEb2') || (newData.hasChildren(['choice','round','elapsed','submittedAt']) && (newData.child('choice').val() === 1 || newData.child('choice').val() === 2 || newData.child('choice').val() === 3) && newData.child('round').val() === root.child('state/round').val() && newData.child('elapsed').isNumber() && newData.child('elapsed').val() >= 0 && newData.child('elapsed').val() <= 30000 && newData.child('submittedAt').val() === now && newData.child('elapsed').val() >= 30000 - (root.child('state/deadline').val() - now) - 1500 && newData.child('elapsed').val() <= 30000 - (root.child('state/deadline').val() - now) + 1500)",
         "choice": {},
         "round": {},
         "elapsed": {},
@@ -38,19 +38,19 @@
       ".read": "auth != null",
       "$class": {
         ".write": "auth != null && ($class.matches(/^[12]-[1-8]$/) || $class.matches(/^3-[1-7]$/)) && root.child('roster').child($class).child('uid').val() === auth.uid && root.child('state/phase').val() === 'question' && now < root.child('state/deadline').val() && newData.exists()",
-        ".validate": "(auth != null && auth.uid === 'YOUR_ADMIN_UID') || (newData.hasChildren(['ready']) && newData.child('ready').val() === true)",
+        ".validate": "(auth != null && auth.uid === 'k105y88NXxZlVmu3m5TqAdcQQEb2') || (newData.hasChildren(['ready']) && newData.child('ready').val() === true)",
         "ready": {},
         "choice": {
-          ".validate": "auth != null && auth.uid === 'YOUR_ADMIN_UID'"
+          ".validate": "auth != null && auth.uid === 'k105y88NXxZlVmu3m5TqAdcQQEb2'"
         },
         "round": {
-          ".validate": "auth != null && auth.uid === 'YOUR_ADMIN_UID'"
+          ".validate": "auth != null && auth.uid === 'k105y88NXxZlVmu3m5TqAdcQQEb2'"
         },
         "elapsed": {
-          ".validate": "auth != null && auth.uid === 'YOUR_ADMIN_UID'"
+          ".validate": "auth != null && auth.uid === 'k105y88NXxZlVmu3m5TqAdcQQEb2'"
         },
         "submittedAt": {
-          ".validate": "auth != null && auth.uid === 'YOUR_ADMIN_UID'"
+          ".validate": "auth != null && auth.uid === 'k105y88NXxZlVmu3m5TqAdcQQEb2'"
         },
         "$other": {
           ".validate": false

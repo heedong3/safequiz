@@ -1,10 +1,10 @@
-// Firebase 콘솔 > 프로젝트 설정 > 내 앱 > SDK 설정 및 구성에서 복사
 export const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  databaseURL: "YOUR_DATABASE_URL",
-  projectId: "YOUR_PROJECT",
-  appId: "YOUR_APP_ID"
+  "apiKey": "AIzaSyBgT3nJeIrPiPtHfixeAm4eFmDKS2ABKhs",
+  "authDomain": "safequiz-b00f2.firebaseapp.com",
+  "databaseURL": "https://safequiz-b00f2-default-rtdb.asia-southeast1.firebasedatabase.app",
+  "projectId": "safequiz-b00f2",
+  "storageBucket": "safequiz-b00f2.firebasestorage.app",
+  "messagingSenderId": "509598393696",
+  "appId": "1:509598393696:web:96246fb08b77f418e9aa05"
 };
-// Authentication에서 만든 관리자 계정의 UID (database.rules.json에도 동일하게 입력)
-export const ADMIN_UID = "YOUR_ADMIN_UID";
+export const ADMIN_UID = "k105y88NXxZlVmu3m5TqAdcQQEb2";
